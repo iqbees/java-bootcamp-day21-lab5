@@ -5,7 +5,7 @@ import lombok.Data;
 
 @Data
 @AllArgsConstructor
-public class Task {
+public class Project {
 
     private String id;
     private String title;
