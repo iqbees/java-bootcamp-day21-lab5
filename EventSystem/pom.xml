@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>Lab5EventSystem</artifactId>
+    <artifactId>EventSystem</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>Lab5EventSystem</name>
-    <description>Lab5EventSystem</description>
+    <name>EventSystem</name>
+    <description>EventSystem</description>
     <url/>
     <licenses>
         <license/>

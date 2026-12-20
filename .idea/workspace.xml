@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5d7b2182-776c-4300-8d00-3a63df9c6574" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/TrackerSystem/src/main/java/com/example/lab5trackersystem/Controller/TaskController.java" beforeDir="false" afterPath="$PROJECT_DIR$/TrackerSystem/src/main/java/com/example/lab5trackersystem/Controller/ProjectController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TrackerSystem/src/main/java/com/example/lab5trackersystem/Model/Task.java" beforeDir="false" afterPath="$PROJECT_DIR$/TrackerSystem/src/main/java/com/example/lab5trackersystem/Model/Project.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000460663208445" />
+      <entry key="S2" value="1.1465027854593142" />
+      <entry key="S5" value="1.4638081254891513" />
+      <entry key="S10" value="1.6810345993333606" />
+      <entry key="S30" value="1.8798116846240367" />
+      <entry key="S60" value="1.9379827741616775" />
+      <entry key="M2" value="1.9684951079699253" />
+      <entry key="M5" value="1.987277885068691" />
+      <entry key="M10" value="2.0070679044133057" />
+      <entry key="M15" value="2.3450790529590115" />
+      <entry key="M30" value="11.61234009013713" />
+      <entry key="H1" value="53.64713897889922" />
+      <entry key="H2" value="122.43865019968658" />
+      <entry key="H4" value="186.1989280858386" />
+      <entry key="D1" value="264.6585466811495" />
+      <entry key="W1" value="281.151609329047" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="3.949536076740764E-234" />
+      <entry key="S30" value="4.340081503484721E-78" />
+      <entry key="S60" value="5.613152635375554E-39" />
+      <entry key="M2" value="2.586702663860395E-19" />
+      <entry key="M5" value="2.553209622115871E-7" />
+      <entry key="M10" value="0.0036426204396771853" />
+      <entry key="M15" value="0.09713308232304448" />
+      <entry key="M30" value="2.7511075440628003" />
+      <entry key="H1" value="14.99244562048412" />
+      <entry key="H2" value="35.20700845862274" />
+      <entry key="H4" value="54.03108095054059" />
+      <entry key="D1" value="77.26390998076494" />
+      <entry key="W1" value="82.15506160000638" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9659363289248455" />
+      <entry key="MS500" value="0.9935449310141309" />
+      <entry key="S2" value="1.1441128408139145" />
+      <entry key="S5" value="1.4622801042541145" />
+      <entry key="S10" value="1.680074687821964" />
+      <entry key="S30" value="1.8794319428885367" />
+      <entry key="S60" value="1.937784156117235" />
+      <entry key="M2" value="1.9683935047724321" />
+      <entry key="M5" value="1.9872369326369423" />
+      <entry key="M10" value="2.010678778822159" />
+      <entry key="M15" value="2.4420027654681187" />
+      <entry key="M30" value="14.360669259902688" />
+      <entry key="H1" value="68.63201031645484" />
+      <entry key="H2" value="157.63675167331428" />
+      <entry key="H4" value="240.22316790482714" />
+      <entry key="D1" value="341.92082478285295" />
+      <entry key="W1" value="363.3064230069119" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NjBXztydszt40yCCIjMh1wWiu9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.Lab5Application.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Lab5Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UnknownPolicyInFreeMode" />
+      <module name="Lab5" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.lab5.Lab5Application" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.lab5.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.Lab5Application" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5d7b2182-776c-4300-8d00-3a63df9c6574" name="Changes" comment="" />
+      <created>1797750640336</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797750640336</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
